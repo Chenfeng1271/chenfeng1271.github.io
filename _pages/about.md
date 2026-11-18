@@ -284,7 +284,7 @@ Selected Publications
   <div class="publication-list__body">
     <strong>HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models</strong><br>
     Zhuokun Chen, <span class="author-me">Feng Chen</span>, Xi Lin, Xiyu Wu, Jiahao He, Jianfei Cai, Bohan Zhuang<br>
-    <em>ICLR 2027</em><br>
+    <em>ICLR, 2027</em><br>
     [<a href="https://arxiv.org/pdf/2610.05739v1">Paper</a>] [<a href="https://caesarhhh.github.io/hla-wm/">Project</a>] [<a href="https://github.com/Caesarhhh/HLA_">Code</a>] [<a href="https://huggingface.co/papers/2610.05739">Hugging Face</a>]
   </div>
 </div>
@@ -294,7 +294,7 @@ Selected Publications
   <div class="publication-list__body">
     <strong>Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation</strong><br>
     Weijie Wang<sup>*</sup>, Haomin Zhang<sup>*</sup>, Ye Li<sup>*</sup>, Akide Liu, Zeyu Zhang, Haoyu Zhao, Yefei He, Donny Y. Chen, <span class="author-me">Feng Chen</span>, Bohan Zhuang<br>
-    <em>ICLR 2027</em><br>
+    <em>ICLR, 2027</em><br>
     [<a href="https://arxiv.org/abs/2610.20571">Paper</a>] [<a href="https://lhmd.top/atas/">Project &amp; Demo</a>] [<a href="https://github.com/ziplab/ATAS">Code</a>] [<a href="https://huggingface.co/papers/2610.20571">Hugging Face</a>]
   </div>
 </div>
