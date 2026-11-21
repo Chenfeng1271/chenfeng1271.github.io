@@ -61,8 +61,8 @@ News
 
 Work Experience
 ------
-- **Research Scientist Intern**, Canva, Sydeny (Nov 2026 –)
-- **Research Intern**, Tencent Hunyuan, Shenzhen (Aug 2026 –Nov 2026)
+- **Research Scientist Intern**, Canva, Sydeny (Nov 2026 – )
+- **Research Intern**, Tencent Hunyuan, Shenzhen (Aug 2026 – Nov 2026)
 - **Research Intern**, TikTok, Sydney (Oct 2024 – Apr 2025)
 - **Research Intern**, Ant Group, Hangzhou (Sep 2022 – Apr 2024)
 
