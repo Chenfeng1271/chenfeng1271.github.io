@@ -260,6 +260,15 @@ Selected Publications
 **Efficient and Controllable World Model**
 
 <div class="publication-list__item">
+  <div class="publication-list__venue">ICLR</div>
+  <div class="publication-list__body">
+    <strong>Gen-RSI: Recursive Self-Improvement of Physical Video Generation through World Proxies</strong><br>
+    Akide Liu, Jinbo Xing<sup>&ddagger;</sup>, Chaojie Mao, Ye Li, Mingda Lin, Quanhao Li, Jialong Zuo, Ziyun Dai, Yubo Zhu, Kaixun Jiang, Xiaoxuan He, Zeyu Zhang, Weijie Wang, Kai Zhu, <span class="author-me">Feng Chen</span><sup>&ddagger;</sup>, Yu Liu, Gholamreza Haffari, Bohan Zhuang<br>
+    <em>ICLR, 2027</em>
+  </div>
+</div>
+
+<div class="publication-list__item">
   <div class="publication-list__venue">AAAI</div>
   <div class="publication-list__body">
     <strong>ZipTok3D: High-Fidelity 3D Tokenization with Compact Token Prefixes</strong><br>
