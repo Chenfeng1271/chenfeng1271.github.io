@@ -77,7 +77,7 @@ Preprint
   <div class="publication-list__body">
     <strong>History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models</strong><br>
     Hangyi Kuang<sup>*</sup>, Chengzhi Wang<sup>*</sup>, Yefei He, Weijie Wang, Yuke Zhao, Zhuokun Chen, Zisu Huang, Yifan Yang, Xiaoxuan He<sup>&ddagger;</sup>, <span class="author-me">Feng Chen</span><sup>&ddagger;</sup>, Bohan Zhuang<br>
-        <em>arXiv preprint, 2026</em><br>
+    <em>arXiv preprint, 2026</em><br>
     [<a href="https://arxiv.org/abs/2611.02782">Paper</a>] [<a href="https://ziplab.co/History-Forcing-Project-Page/">Project</a>] [<a href="https://github.com/xzxxntxdy/History-Forcing">Code</a>] [<a href="https://huggingface.co/papers/2611.02782">Hugging Face</a>]
   </div>
 </div>
@@ -177,7 +177,7 @@ Preprint
     <strong>Recent Advances in Multi-modal 3D Scene Understanding: A Comprehensive Survey and Evaluation</strong><br>
     Yinjie Lei, Zixuan Wang, <span class="author-me">Feng Chen</span>, Guoqing Wang, Peng Wang, Yang Yang<br>
     <em>arXiv preprint, 2023</em><br>
-    [<a href="https://arxiv.org/pdf/2310.15676">Paper</a>] [<a href="https://ui.adsabs.harvard.edu/abs/2023arXiv231015676L/abstract">ADS</a>]
+    [<a href="https://arxiv.org/pdf/2310.15676">Paper</a>]
   </div>
 </div>
 
