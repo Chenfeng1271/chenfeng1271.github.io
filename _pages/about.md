@@ -178,6 +178,15 @@ Selected Publications
 **Efficient MLLM/VLA/Agent**
 
 <div class="publication-list__item">
+  <div class="publication-list__venue">AAAI</div>
+  <div class="publication-list__body">
+    <strong>GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding</strong><br>
+    Jiale He, Jiawang Yang, <span class="author-me">Feng Chen</span><sup>&dagger;</sup>, Ziqin Zhou, Mingkui Tan, Jinli Yang, Yinjie Lei<br>
+    <em>AAAI, 2027</em>
+  </div>
+</div>
+
+<div class="publication-list__item">
   <div class="publication-list__venue">ECCV</div>
   <div class="publication-list__body">
     <strong>PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models</strong><br>
