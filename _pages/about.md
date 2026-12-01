@@ -48,6 +48,7 @@ Currently, my research focuses on **embodied learning**, with two main direction
 
 News
 ------
+- **[2026.012]** 🎉 3 paper accepted to **AAAI 2027**.
 - **[2026.11]** I joined **Canva** as a Research Scientist Intern. Sydney, I'm back! 🥳
 - **[2026.10]** Our new work, [**History Forcing**](https://ziplab.co/History-Forcing-Project-Page/), is now available!
 - **[2026.08]** I joined **Tencent Hunyuan**, focusing on long-horizon agent RL.
@@ -196,6 +197,16 @@ Selected Publications
     <em>AAAI, 2027</em>
   </div>
 </div> -->
+
+<div class="publication-list__item">
+  <div class="publication-list__venue">AAAI</div>
+  <div class="publication-list__body">
+    <strong>Dynamic Execution Commitment of Vision-Language-Action Models  </strong><br>
+    <span class="author-me">Feng Chen</span>, Xianghui Wang, Yuxuan Chen, Boying Li, Yefei He, Zeyu Zhang, Yicheng Wu &nbsp;<br>
+    <em>AAAI, 2027</em><br>
+    [<a href="https://arxiv.org/pdf/2605.11567">Paper</a>] [<a href="https://inceptionwang.github.io/A3/">Project</a>] [<a href="https://github.com/INCEPTIONwang/A3">Code</a>]
+  </div>
+</div>
 
 <div class="publication-list__item">
   <div class="publication-list__venue">ECCV</div>
