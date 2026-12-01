@@ -48,7 +48,7 @@ Currently, my research focuses on **embodied learning**, with two main direction
 
 News
 ------
-- **[2026.012]** 🎉 3 paper accepted to **AAAI 2027**.
+- **[2026.12]** 🎉 3 paper accepted to **AAAI 2027**.
 - **[2026.11]** I joined **Canva** as a Research Scientist Intern. Sydney, I'm back! 🥳
 - **[2026.10]** Our new work, [**History Forcing**](https://ziplab.co/History-Forcing-Project-Page/), is now available!
 - **[2026.08]** I joined **Tencent Hunyuan**, focusing on long-horizon agent RL.
