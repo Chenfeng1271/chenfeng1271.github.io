@@ -48,7 +48,7 @@ Currently, my research focuses on **embodied learning**, with two main direction
 
 News
 ------
-- **[2026.12]** 🎉 3 paper accepted to **AAAI 2027**.
+- **[2026.12]** 🎉 3 papers accepted to **AAAI 2027**.
 - **[2026.11]** I joined **Canva** as a Research Scientist Intern. Sydney, I'm back! 🥳
 - **[2026.06]** 🎉 4 papers accepted to **ECCV 2026**.
 - **[2026.04]** 🎉 1 paper accepted to **IEEE TAFFC**.
