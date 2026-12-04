@@ -74,6 +74,16 @@ Preprint
 <div class="publication-list__item">
   <div class="publication-list__venue">arXiv</div>
   <div class="publication-list__body">
+    <strong>Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots</strong><br>
+    Shiyu Huang, Junjie He, Lianrui Fan, ..., <span class="author-me">Feng Chen</span>, ..., Wenbo Ding, Ping Luo, Baoqiu Cui<br>
+    <em>arXiv preprint, 2026</em><br>
+    [<a href="https://arxiv.org/abs/2612.05701">Paper</a>]
+  </div>
+</div>
+
+<div class="publication-list__item">
+  <div class="publication-list__venue">arXiv</div>
+  <div class="publication-list__body">
     <strong>History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models</strong><br>
     Hangyi Kuang<sup>*</sup>, Chengzhi Wang<sup>*</sup>, Yefei He, Weijie Wang, Yuke Zhao, Zhuokun Chen, Zisu Huang, Yifan Yang, Xiaoxuan He<sup>&ddagger;</sup>, <span class="author-me">Feng Chen</span><sup>&ddagger;</sup>, Bohan Zhuang<br>
     <em>arXiv preprint, 2026</em><br>
