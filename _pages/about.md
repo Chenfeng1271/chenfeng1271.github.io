@@ -37,7 +37,7 @@ Hi 👋, I am a final-year Ph.D. candidate  at the University of Adelaide, super
 
 - **Long Context Decoding Efficiency of Visual Generation** with speculative decoding, parallel pretraining and post-training distillation, including [ZipAR](https://arxiv.org/abs/2412.04062), [NAR](https://yuanyu0.github.io/nar/) and [FlashAR](https://lxazjk.github.io/FlashAR/).
 
-Currently, my research focuses on **embodied learning**, with two main directions:
+Currently, my research focuses on **Physical Intelligence**, with two main directions:
 
 - **Long-horizon Decision Efficiency of VLA/WAM/Agent**: improving <span class="research-keyword">policy efficiency</span> and <span class="research-keyword">computation efficiency</span> of VLA/WAM/Agent models to complete tasks with fewer action steps and over longer horizons, reducing redundant inference cost while maintaining robust task performance.
 
