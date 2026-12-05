@@ -48,7 +48,7 @@ Currently, my research focuses on **physical intelligence**, with two main direc
 
 News
 ------
-- **[2026.12]** 🎉 1 paper accepted to **ACM Computing Survey**.
+- **[2026.12]** 🎉 1 paper accepted to **ACM Computing Surveys**.
 - **[2026.12]** 🎉 3 papers accepted to **AAAI 2027**.
 - **[2026.11]** I joined **Canva** as a Research Scientist Intern. Sydney, I'm back! 🥳
 - **[2026.06]** 🎉 4 papers accepted to **ECCV 2026**.
