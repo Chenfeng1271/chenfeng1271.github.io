@@ -164,15 +164,7 @@ Preprint
 
 
 
-<div class="publication-list__item">
-  <div class="publication-list__venue">arXiv</div>
-  <div class="publication-list__body">
-    <strong>Recent Advances in Multi-modal 3D Scene Understanding: A Comprehensive Survey and Evaluation</strong><br>
-    Yinjie Lei, Zixuan Wang, <span class="author-me">Feng Chen</span>, Guoqing Wang, Peng Wang, Yang Yang<br>
-    <em>arXiv preprint, 2023</em><br>
-    [<a href="https://arxiv.org/pdf/2310.15676">Paper</a>]
-  </div>
-</div>
+
 
 Selected Publications
 ------
@@ -180,6 +172,16 @@ Selected Publications
 
 
 **Efficient MLLM/VLA/Agent**
+
+<div class="publication-list__item">
+  <div class="publication-list__venue">ACM Computing Surveys</div>
+  <div class="publication-list__body">
+    <strong>Recent Advances in Multi-modal 3D Scene Understanding: A Comprehensive Survey and Evaluation</strong><br>
+    Yinjie Lei, Zixuan Wang, <span class="author-me">Feng Chen</span>, Guoqing Wang, Peng Wang, Yang Yang<br>
+    <em>ACM Computing Surveys</em><br>
+    [<a href="https://arxiv.org/pdf/2310.15676">Paper</a>]
+  </div>
+</div>
 
 <div class="publication-list__item">
   <div class="publication-list__venue">AAAI</div>
