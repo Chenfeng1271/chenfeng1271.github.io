@@ -48,7 +48,7 @@ Currently, my research focuses on **physical intelligence**, with two main direc
 
 News
 ------
-
+- **[2026.12]** 🎉 1 paper accepted to **ACM Computing Survey**.
 - **[2026.12]** 🎉 3 papers accepted to **AAAI 2027**.
 - **[2026.11]** I joined **Canva** as a Research Scientist Intern. Sydney, I'm back! 🥳
 - **[2026.06]** 🎉 4 papers accepted to **ECCV 2026**.
@@ -71,15 +71,7 @@ Preprint
 
 <p><sup>*</sup> Equal contribution. <sup>&dagger;</sup> Project lead. <sup>&ddagger;</sup> Corresponding author.</p>
 
-<div class="publication-list__item">
-  <div class="publication-list__venue">arXiv</div>
-  <div class="publication-list__body">
-    <strong>Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots</strong><br>
-    Shiyu Huang, Junjie He, Lianrui Fan, ..., <span class="author-me">Feng Chen</span>, ..., Wenbo Ding, Ping Luo, Baoqiu Cui<br>
-    <em>arXiv preprint, 2026</em><br>
-    [<a href="https://arxiv.org/abs/2612.05701">Paper</a>]
-  </div>
-</div>
+
 
 <div class="publication-list__item">
   <div class="publication-list__venue">arXiv</div>
