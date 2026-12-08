@@ -188,7 +188,8 @@ Selected Publications
   <div class="publication-list__body">
     <strong>GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding</strong><br>
     Jiale He, Jiawang Yang, <span class="author-me">Feng Chen</span><sup>&dagger;</sup>, Ziqin Zhou, Mingkui Tan, Jinli Yang, Yinjie Lei<br>
-    <em>AAAI, 2027</em>
+    <em>AAAI, 2027</em><br>
+    [<a href="https://arxiv.org/abs/2612.08437">Paper</a>]
   </div>
 </div>
 
