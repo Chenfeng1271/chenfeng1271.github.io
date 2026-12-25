@@ -112,6 +112,14 @@
   min-width: 0;
 }
 
+.paper-oral {
+  color: #d62828;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
 @include breakpoint(max-width $small) {
   .publication-list__item {
     grid-template-columns: 1fr;
