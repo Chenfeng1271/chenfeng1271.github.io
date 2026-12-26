@@ -43,8 +43,8 @@ Currently, my research focuses on **physical intelligence**, with two main direc
 
 - **World State in World Models**: studying world models through a progressive pipeline from <span class="research-keyword">physical video generation</span> and <span class="research-keyword">physical system modeling</span> to <span class="research-keyword">world state evolution</span> and <span class="research-keyword">next-state prediction</span>, aiming to model physical and causal world states for more faithful world simulation.
 
-<span class="recruiting-note">We are looking for highly self-motivated Master, PhD students and interns. If you are interested in joining our <a href="https://ziplab.co/people/">ZipLab</a> team, please feel free to contact us with your CV as the <a href="https://ziplab.co/uploads/zip-lab-poster-full.html">post</a>!</span>
-
+<!-- <span class="recruiting-note">We are looking for highly self-motivated Master, PhD students and interns. If you are interested in joining our <a href="https://ziplab.co/people/">ZipLab</a> team, please feel free to contact us with your CV as the <a href="https://ziplab.co/uploads/zip-lab-poster-full.html">post</a>!</span>
+ -->
 
 News
 ------
