@@ -39,7 +39,7 @@ Hi 👋, I am a final-year Ph.D. candidate  at the University of Adelaide, super
 
 Currently, my research focuses on **physical intelligence**, with two main directions:
 
-- **Long-horizon Decision Efficiency of VLA/WAM/Agent**: improving <span class="research-keyword">policy efficiency</span> and <span class="research-keyword">computation efficiency</span> of VLA/WAM/Agent models to complete tasks with fewer action steps and over longer horizons, reducing redundant inference cost while maintaining robust task performance.
+- **Deployment Efficiency of VLA/WAM/Agent**: improving <span class="research-keyword">policy efficiency</span> and <span class="research-keyword">computation efficiency</span> of VLA/WAM/Agent models for real-world robotic deployment, completing tasks with fewer action steps over longer horizons, and building <span class="research-keyword">recursive self-improvement infrastructure</span> that lets deployed robots keep improving from operating experience at low inference and data cost.
 
 - **World State in World Models**: studying world models through a progressive pipeline from <span class="research-keyword">physical video generation</span> and <span class="research-keyword">physical system modeling</span> to <span class="research-keyword">world state evolution</span> and <span class="research-keyword">next-state prediction</span>, aiming to model physical and causal world states for more faithful world simulation.
 
@@ -48,10 +48,10 @@ Currently, my research focuses on **physical intelligence**, with two main direc
 
 News
 ------
+- **[2027.01]** 🎉 Happy New Year.
 - **[2026.12]** 🎉 4 papers accepted to **ICLR 2027**.
 - **[2026.12]** 🎉 1 paper accepted to **ACM Computing Surveys**.
 - **[2026.12]** 🎉 3 papers accepted to **AAAI 2027**.
-- **[2026.11]** I joined **Canva** as a Research Scientist Intern. Sydney, I'm back! 🥳
 - **[2026.06]** 🎉 4 papers accepted to **ECCV 2026**.
 - **[2026.04]** 🎉 1 paper accepted to **IEEE TAFFC**.
 - **[2026.04]** 🎉 2 papers accepted to **ACL 2026**.
