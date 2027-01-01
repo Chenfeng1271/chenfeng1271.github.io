@@ -39,7 +39,7 @@ Hi 👋, I am a final-year Ph.D. candidate  at the University of Adelaide, super
 
 Currently, my research focuses on **physical intelligence**, with two main directions:
 
-- **Deployment Efficiency of VLA/WAM/Agent**: improving <span class="research-keyword">policy efficiency</span> and <span class="research-keyword">computation efficiency</span> of VLA/WAM/Agent models for real-world robotic deployment, completing tasks with fewer action steps over longer horizons, and building <span class="research-keyword">recursive self-improvement infrastructure</span> that lets deployed robots keep improving from operating experience at low inference and data cost.
+- **Deployment Efficiency of VLA/WAM/Agent**: making VLA/WAM/Agent models efficient enough to be deployed and to keep improving in the real world, from <span class="research-keyword">policy efficiency</span> (fewer action steps over longer horizons) and <span class="research-keyword">computation efficiency</span> (lower inference cost) to <span class="research-keyword">recursive self-improvement infrastructure</span> that turns deployment experience into continual gains.
 
 - **World State in World Models**: studying world models through a progressive pipeline from <span class="research-keyword">physical video generation</span> and <span class="research-keyword">physical system modeling</span> to <span class="research-keyword">world state evolution</span> and <span class="research-keyword">next-state prediction</span>, aiming to model physical and causal world states for more faithful world simulation.
 
